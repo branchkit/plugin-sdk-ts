@@ -289,7 +289,7 @@ export abstract class Events extends Methods {
     this.on(EventPrivilegeGranted, (params) => fn(params as PrivilegeGrantedEventParams));
   }
 
-  /** Register `fn` for the _platform.selection.picked event: An item of a selection was picked: names whose list (plugin_id) and who answered it (picked_by). */
+  /** Register `fn` for the _platform.selection.picked event: An item of the receiving plugin's selection was picked: names the list's owner (plugin_id) and who answered it (picked_by). Addressed to the owner alone. */
   onSelectionPicked(fn: (params: SelectionPickedEventParams) => void | Promise<void>): void {
     this.on(EventSelectionPicked, (params) => fn(params as SelectionPickedEventParams));
   }
