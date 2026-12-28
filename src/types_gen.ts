@@ -777,6 +777,11 @@ export interface CommandOverride {
   action: string;
   default_pattern: string;
   new_pattern: string;
+  /**
+   * The plugin that made this edit, which then applies to that plugin's
+   * own commands only. Absent for the person's edit, which applies to any.
+   */
+  set_by?: string;
 }
 
 export interface CommandRowData {
