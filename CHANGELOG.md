@@ -3,6 +3,17 @@
 Versions before this file predate it; their contents are in the repo's
 git history.
 
+## 0.17.0 — 2026-12-28
+
+- `CommandOverride` gains `set_by`: the plugin that made a phrase edit, absent for the person's.
+  A plugin's override or added phrase is for its own commands: the platform
+  refuses one for another plugin's, and a plugin removes only the edits it
+  made. The newest edit of a command is the one it is said by.
+- Deleting, resetting or replacing a voice command the plugin did not make
+  needs the new `commands.manage` privilege.
+- `_platform.selection.picked` is delivered to the plugin whose list it was,
+  no longer to every subscriber.
+
 ## 0.16.0 — 2026-11-06
 
 - `OutputAttention` (`"polite"` | `"interrupt"`) and `attention` on the output state: the one value the platform computes for how much a document may claim the person's attention, read by every renderer.
